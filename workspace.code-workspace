@@ -1,0 +1,31 @@
+{
+	"folders": [
+		{
+			"name": "workspace",
+			"path": "../workspace"
+		},
+		{
+			"name": "website",
+			"path": "../website"
+		},
+		{
+			"name": "webLab_2",
+			"path": "../../../../xampp/htdocs/webLab_2"
+		},
+		{
+			"path": "../nlp_ml"
+		},
+		{
+			"path": "../portfolio"
+		},
+		{
+			"path": "../React_workspace"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "portfolio"
+	}
+}
